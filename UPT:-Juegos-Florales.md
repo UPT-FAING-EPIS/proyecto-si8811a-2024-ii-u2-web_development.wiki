@@ -1,4 +1,4 @@
-### Características del Producto y Futuras Versiones**
+### Características del Producto**
 
 **Características Actuales del Producto:**
 
