@@ -10,6 +10,6 @@
 - **Lugares:** Registro de los lugares donde se llevarán a cabo los eventos, con detalles de localización y capacidades.
 - **Login:** Sistema de autenticación para el acceso seguro de los usuarios, con roles específicos como administrador y participante.
 
-## Creacion de paquete
+## Creación de paquete
 
 [TimerFG](https://github.com/erick007ml/timerfg/tree/main)
